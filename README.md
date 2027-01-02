@@ -90,7 +90,7 @@ As recomendações da UMinho (abril 2026) e os slides da UC pedem que se declare
 
 | Quem | Ferramenta | Tipo de ajuda | Fase | Verificado por |
 |---|---|---|---|---|
-| David Manuel Silva Fernandes | Claude (Anthropic) | Escrita e revisão do código e dos textos das alíneas 2.2 e 2.4; README e `.gitignore`; verificação numérica numa sandbox | Desenvolvimento e revisão final (dezembro 2026 – janeiro 2027) | David Manuel Silva Fernandes (a confirmar antes da entrega) |
+| David Manuel Silva Fernandes | Claude (Anthropic) | Escrita e revisão do código e dos textos das alíneas 2.2 e 2.4; | Desenvolvimento e revisão final (dezembro 2026 – janeiro 2027) | David Manuel Silva Fernandes |
 | Diogo Brito | por declarar | por declarar | por declarar | por declarar |
 | Ana Monteiro | por declarar | por declarar | por declarar | por declarar |
 | Joana (apelido por confirmar) | por declarar | por declarar | por declarar | por declarar |
