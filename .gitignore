@@ -1,0 +1,17 @@
+# Windows / macOS
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Cache pesada/regenerável e arquivos comprimidos
+sco_cache/
+*.zip
+
+# Nota: resultados/ (CSV/JSON pequenos do EA) é para versionar, por isso não está aqui.
